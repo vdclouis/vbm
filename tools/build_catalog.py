@@ -180,8 +180,6 @@ def page(lang, path_by_lang, title, desc, body, jsonld, og_image=None, og_alt=""
 <meta property="og:image" content="{og_img}">
 <meta property="og:image:alt" content="{e(og_alt)}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{up}assets/style.css">
 <link rel="stylesheet" href="{up}assets/catalog.css">
 <script src="{up}assets/catalog.js" defer></script>

@@ -50,4 +50,4 @@
 - [Glossary](https://verbeemen.be/en/kennisbank.html#begrippenlijst)
 
 ## About
-- [About Verbeemen DS](https://verbeemen.be/en/over-ons.html): Verbeemen started more than 100 years ago as a foundry in Mechelen. Today Verbeemen DS designs, assembles and tests dispensing systems in Heist-op-den-Berg. Owned since 2022 by Arnaud and Louis Van de Calseyde.
+- [About Verbeemen DS](https://verbeemen.be/en/over-ons.html): Verbeemen started more than 100 years ago as a foundry in Mechelen. Today Verbeemen DS designs, assembles and tests dispensing systems in Heist-op-den-Berg. Owned since 2022 by Van de Calseyde (vandecalseyde.be).

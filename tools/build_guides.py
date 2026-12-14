@@ -337,7 +337,7 @@ def main():
     txt = txt.split("\n## Technical guides")[0].rstrip() + "\n\n## Technical guides\n" + "".join(
         f"- [{g['title']['en'] if 'title' in g else g['short']['en']}]({SITE}en/{g['file']}): {g['teaser']['en']}\n"
         for g in all_guides) + f"- [Glossary]({SITE}en/kennisbank.html#begrippenlijst)\n" + (
-        f"\n## About\n- [About Verbeemen DS]({SITE}en/over-ons.html): {ABOUT['desc']['en']} Owned since 2022 by Arnaud and Louis Van de Calseyde.\n")
+        f"\n## About\n- [About Verbeemen DS]({SITE}en/over-ons.html): {ABOUT['desc']['en']} Owned since 2022 by Van de Calseyde (vandecalseyde.be).\n")
     with open(p, "w", encoding="utf-8") as f:
         f.write(txt)
     print(f"guides: {n} pages")
