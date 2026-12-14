@@ -6,9 +6,9 @@
 .prod-card:hover{border-color:var(--cyan);transform:translateY(-2px);}
 .prod-card-img{aspect-ratio:1/1;background:#fff;border-radius:var(--radius);overflow:hidden;display:flex;align-items:center;justify-content:center;margin-bottom:12px;}
 .prod-card-img img{width:100%;height:100%;object-fit:contain;}
-.prod-card h3{font-size:.95rem;line-height:1.3;margin:4px 0 0;}
+.prod-card h3,.prod-card .h3{font-size:.95rem;line-height:1.3;margin:4px 0 0;}
 .prod-code{font-family:var(--mono);font-size:.72rem;letter-spacing:.04em;color:var(--slate);}
-.cat-card h3{font-size:1.05rem;}
+.cat-card h3,.cat-card .h3{font-size:1.05rem;}
 .prod-noimg{width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:var(--blueprint);font-family:var(--mono);font-size:.8rem;color:var(--slate);}
 .prod-hero{padding:48px 0 48px;}
 .prod-hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;}
@@ -67,8 +67,8 @@
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
 #zoekresultaten[hidden],#categorieen[hidden]{display:none;}
 
-.prod-card h3{overflow-wrap:break-word;}
-@media (max-width:720px){.prod-card h3{hyphens:auto;-webkit-hyphens:auto;}}
+.prod-card h3,.prod-card .h3{overflow-wrap:break-word;}
+@media (max-width:720px){.prod-card h3,.prod-card .h3{hyphens:auto;-webkit-hyphens:auto;}}
 /* polish: keyboard focus, reduced motion, no-photo placeholder */
 .prod-card:focus-visible,.cat-chip:focus-visible,.f-opt:focus-visible,.f-reset:focus-visible,.guide-card:focus-visible{outline:2px solid var(--cyan);outline-offset:2px;}
 @media (prefers-reduced-motion:reduce){.prod-card,.prod-card:hover{transition:none;transform:none;}}
@@ -77,5 +77,5 @@
 .prod-about{font-size:.92rem;color:var(--slate);margin-top:18px;line-height:1.55;}
 .prod-guides{font-size:.92rem;margin-top:10px;}
 .prod-guides span{color:var(--slate);}
-.prod-guides a{color:var(--cyan-dark,#0a7ea4);text-decoration:none;font-weight:500;}
+.prod-guides a{color:var(--cyan-deep);text-decoration:underline;text-underline-offset:.15em;font-weight:500;}
 .prod-guides a:hover{text-decoration:underline;}

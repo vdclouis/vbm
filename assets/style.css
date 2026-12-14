@@ -19,7 +19,7 @@
 /* ==========================================================================
    VERBEEMEN DS — design system
    Palette:  graphite #1C2530 · steel #2E4057 · blueprint #E7ECEE
-             paper #FAFAF9 · cyan #00CAFF (graphics/dark bg) · cyan-deep #0077A3 (text on light bg)
+             paper #FAFAF9 · cyan #00CAFF (graphics/dark bg) · cyan-deep #006F9A (text on light bg)
              slate #5B6770 · line #C7D0D4
    Type:     Space Grotesk (display) / IBM Plex Sans (body) / IBM Plex Mono (data)
    ========================================================================== */
@@ -30,7 +30,7 @@
   --blueprint:#E7ECEE;
   --paper:#FAFAF9;
   --cyan:#00CAFF;
-  --cyan-deep:#0077A3;
+  --cyan-deep:#006F9A;
   --slate:#5B6770;
   --line:#C7D0D4;
 
@@ -62,7 +62,7 @@ h1,h2,h3,h4{
 }
 h1{font-size:clamp(2.1rem,4.2vw,3.4rem);}
 h2{font-size:clamp(1.6rem,2.6vw,2.2rem);}
-h3{font-size:1.25rem;}
+h3,h2.h3{font-size:1.25rem;}
 p{margin:0 0 1em;color:var(--steel);}
 .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px;}
 :focus-visible{outline:2px solid var(--cyan);outline-offset:2px;}
@@ -92,8 +92,8 @@ p{margin:0 0 1em;color:var(--steel);}
   height:76px;gap:28px;
 }
 .header-actions{display:flex;align-items:center;gap:22px;}
-.lang-switch{display:flex;align-items:center;gap:5px;font-family:var(--mono);font-size:.76rem;color:#7C8994;flex-shrink:0;}
-.lang-switch a{color:#7C8994;padding:2px;}
+.lang-switch{display:flex;align-items:center;gap:5px;font-family:var(--mono);font-size:.76rem;color:#8B98A0;flex-shrink:0;}
+.lang-switch a{color:#8B98A0;padding:2px;}
 .lang-switch a.active{color:var(--cyan);font-weight:700;}
 .lang-switch a:hover{color:var(--paper);}
 .lang-switch .sep{color:#3A4550;}
@@ -241,7 +241,7 @@ nav.main-nav > a.nav-cta:hover{background:#5BDCFF;}
 }
 .hero-photo img{width:100%;height:auto;display:block;}
 .photo-caption{
-  font-family:var(--mono);font-size:.72rem;color:#7C8994;
+  font-family:var(--mono);font-size:.72rem;color:#8B98A0;
   text-align:center;margin-top:16px;letter-spacing:.06em;text-transform:uppercase;
 }
 .gauge-needle{transform-origin:100px 100px;animation:sweep 1.6s cubic-bezier(.2,.8,.2,1) forwards;}
@@ -275,7 +275,7 @@ nav.main-nav > a.nav-cta:hover{background:#5BDCFF;}
 }
 .card:hover{border-color:var(--cyan);transform:translateY(-2px);}
 .card .icon{width:34px;height:34px;color:var(--cyan-deep);margin-bottom:16px;}
-.card h3{margin-bottom:.35em;}
+.card h3,.card .h3{margin-bottom:.35em;}
 .card p{font-size:.94rem;margin-bottom:.8em;}
 .card .card-link{font-family:var(--mono);font-size:.76rem;text-transform:uppercase;letter-spacing:.06em;color:var(--cyan-deep);}
 
@@ -393,16 +393,16 @@ nav.main-nav > a.nav-cta:hover{background:#5BDCFF;}
 /* ---------- footer ---------- */
 footer.site-footer{background:var(--graphite);color:#B8C2C7;padding:56px 0 28px;margin-top:0;}
 footer.site-footer .grid-4{gap:32px;}
-footer.site-footer h4{color:var(--paper);font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;font-family:var(--mono);margin-bottom:1em;}
+footer.site-footer h2{color:var(--paper);font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;font-family:var(--mono);margin-bottom:1em;}
 footer.site-footer a:hover{color:var(--paper);}
 footer.site-footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:9px;font-size:.9rem;}
 .footer-bottom{
   border-top:1px solid rgba(255,255,255,.1);margin-top:40px;padding-top:22px;
   display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
-  font-family:var(--mono);font-size:.74rem;color:#7C8A91;
+  font-family:var(--mono);font-size:.74rem;color:#8B98A0;
 }
 .lang-note{
-  font-family:var(--mono);font-size:.74rem;color:#7C8A91;
+  font-family:var(--mono);font-size:.74rem;color:#8B98A0;
   border:1px solid rgba(255,255,255,.15);border-radius:var(--radius);padding:6px 10px;
 }
 
@@ -424,7 +424,7 @@ footer.site-footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direc
 .guide-back{color:var(--slate)!important;font-size:.9rem;}
 .guide-card{display:block;text-decoration:none;color:inherit;transition:border-color .15s;}
 .guide-card:hover{border-color:var(--cyan);}
-.guide-card h3{margin:6px 0 8px;}
+.guide-card h3,.guide-card .h3{margin:6px 0 8px;}
 .guide-card p{font-size:.92rem;color:var(--slate);}
 .guide-card .card-link{color:var(--cyan-deep, var(--steel));}
 .guide-grid{margin-top:14px;}
@@ -453,3 +453,6 @@ footer.site-footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direc
 .about .about-facts dt{color:var(--slate);font-weight:500;}
 .about .about-facts dd{color:var(--graphite);}
 @media (max-width:720px){.about .kv-row{grid-template-columns:1fr;gap:4px;}}
+
+/* links in running text: underline, so they are not distinguished by colour alone (axe link-in-text-block) */
+p a:not(.btn),.glossary dd a{text-decoration:underline;text-underline-offset:.15em;}

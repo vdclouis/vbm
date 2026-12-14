@@ -141,7 +141,7 @@ def lang_switch(path_by_lang, here_lang):
     for lg in ("nl", "fr", "en"):
         cls = ' class="active"' if lg == here_lang else ""
         links.append(f'<a href="{rel(here, path_by_lang[lg])}"{cls}>{lg.upper()}</a>')
-    return '<div class="lang-switch">\n        ' + '<span class="sep">·</span>\n        '.join(links) + "\n      </div>"
+    return '<div class="lang-switch">\n        ' + '<span class="sep" aria-hidden="true">·</span>\n        '.join(links) + "\n      </div>"
 
 
 def page(lang, path_by_lang, title, desc, body, jsonld, og_image=None, og_alt=""):
@@ -189,7 +189,9 @@ def page(lang, path_by_lang, title, desc, body, jsonld, og_image=None, og_alt=""
 
 {header}
 
+<main id="main">
 {body}
+</main>
 
 {tail}"""
 
@@ -353,17 +355,19 @@ def main():
         size = 'width="320" height="320"' if thumb else 'width="800" height="800"'
         return f'<img src="{src}" alt="{e(i["name"][lang])}" {size} loading="{"lazy" if thumb else "eager"}">'
 
-    def card(i, here, lang, data=""):
+    def card(i, here, lang, data="", top=False):
+        # top: card directly under the h1 (no h2 in between), so it gets an h2 styled as h3
+        h = ('<h2 class="h3">', "</h2>") if top else ("<h3>", "</h3>")
         return (f'<a class="prod-card" href="{rel(here, prod_path(i)[lang])}"{data}>'
                 f'<div class="prod-card-img">{img_tag(i, here, lang, True)}</div>'
-                f'<span class="prod-code">{e(i["code"])}</span><h3>{e(i["name"][lang])}</h3></a>')
+                f'<span class="prod-code">{e(i["code"])}</span>{h[0]}{e(i["name"][lang])}{h[1]}</a>')
 
     def crumbs(here, lang, trail):
         u = UI[lang]
         parts = [f'<a href="{rel(here, LANGS[lang] + "index.html")}">{u["home"]}</a>']
         for label, target in trail:
             parts.append(f'<a href="{rel(here, target)}">{e(label)}</a>' if target else e(label))
-        return '<div class="breadcrumb"><div class="wrap">' + '<span class="sep">/</span>'.join(parts) + "</div></div>"
+        return '<div class="breadcrumb"><div class="wrap">' + '<span class="sep" aria-hidden="true">/</span>'.join(parts) + "</div></div>"
 
     def crumbs_ld(lang, trail):
         u = UI[lang]
@@ -382,7 +386,7 @@ def main():
             n = len(c["items"])
             tiles.append(f'<a class="prod-card cat-card" href="{rel(here, cat_path(c)[lang])}">'
                          f'<div class="prod-card-img">{img_tag(first, here, lang, True)}</div>'
-                         f'<span class="prod-code">{n} {u["items"] if n != 1 else u["item"]}</span><h3>{e(c["name"][lang])}</h3></a>')
+                         f'<span class="prod-code">{n} {u["items"] if n != 1 else u["item"]}</span><h2 class="h3">{e(c["name"][lang])}</h2></a>')
         cat_name = {c["gs"]: c["name"][lang] for c in cats}
         index = []
         for i in items:
@@ -434,9 +438,9 @@ def main():
             cp = cat_path(c)
             here = cp[lang]
             fx = {i["code"]: facets_of(i, c) for i in c["items"]}
-            def dcard(i):
+            def dcard(i, top=False):
                 vals = " ".join(f"{f}:{vid}" for f, lst in fx[i["code"]].items() for vid, _ in lst)
-                return card(i, here, lang, f' data-f="{vals}"' if vals else "")
+                return card(i, here, lang, f' data-f="{vals}"' if vals else "", top)
             filt = ""
             if len(c["items"]) >= 6:
                 groups = []
@@ -469,7 +473,7 @@ def main():
                 cards = None
                 grid_html = "\n".join(parts)
             else:
-                cards = "".join(dcard(i) for i in c["items"])
+                cards = "".join(dcard(i, True) for i in c["items"])
                 grid_html = f'<div class="prod-grid">{cards}</div>'
             group = ""
             if c.get("group"):

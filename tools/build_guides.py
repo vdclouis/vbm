@@ -70,7 +70,7 @@ def page(tpl_file, lang, fname, title, desc, og_type, body, lds, og_image=None, 
     top = re.sub(r'<nav\b.*?</nav>', _nav, top, count=1, flags=re.S)
     if catalog_css and "catalog.js" not in footer:
         footer = footer.replace("</body>", f'<script src="{up}assets/catalog.js" defer></script>\n</body>', 1)
-    return head + "\n</head>" + top + "</header>\n\n" + body + "\n" + footer
+    return head + "\n</head>" + top + "</header>\n\n<main id=\"main\">\n" + body + "\n</main>\n\n" + footer
 
 
 def crumbs(lang, trail):
@@ -78,7 +78,7 @@ def crumbs(lang, trail):
     for label, href in trail[:-1]:
         parts.append(f'<a href="{href}">{e(label)}</a>')
     parts.append(e(trail[-1][0]))
-    return '<div class="breadcrumb"><div class="wrap">' + '<span class="sep">/</span>'.join(parts) + "</div></div>\n"
+    return '<div class="breadcrumb"><div class="wrap">' + '<span class="sep" aria-hidden="true">/</span>'.join(parts) + "</div></div>\n"
 
 
 def crumbs_ld(lang, trail):
@@ -152,7 +152,7 @@ def main():
         cards = "".join(f"""
       <a class="res-card guide-card" href="{g['file']}">
         <span class="eyebrow">{KB['guide_eyebrow'][lang]} · {e(g['topic'][lang])}</span>
-        <h3>{e(g['short'][lang])}</h3>
+        <h2 class="h3">{e(g['short'][lang])}</h2>
         <p>{e(g['teaser'][lang])}</p>
         <span class="card-link">{KB['read'][lang]}</span>
       </a>""" for g in all_guides)
