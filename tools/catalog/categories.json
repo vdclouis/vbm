@@ -1,0 +1,408 @@
+[
+ {
+  "gs": "high-pressure-regulators",
+  "slug": "hogedrukregelaars",
+  "group": "druk-regelaars",
+  "name": {
+   "nl": "Hogedrukregelaars",
+   "fr": "Détendeurs haute pression",
+   "en": "High-pressure regulators"
+  },
+  "intro": {
+   "nl": "Primaire CO2/N2-regelaars voor montage op de gasfles of -bundel, met veiligheidsventiel en uitgangen naar keuze.",
+   "fr": "Détendeurs primaires CO2/N2 à monter sur la bouteille ou le cadre, avec soupape de sécurité et sorties au choix.",
+   "en": "Primary CO2/N2 regulators for mounting on the cylinder or bundle, with safety valve and a choice of outlets."
+  },
+  "cover": "092A0137"
+ },
+ {
+  "gs": "low-pressure-regulators",
+  "slug": "lagedrukregelaars",
+  "group": "druk-regelaars",
+  "name": {
+   "nl": "Lagedrukregelaars",
+   "fr": "Détendeurs basse pression",
+   "en": "Low-pressure regulators"
+  },
+  "intro": {
+   "nl": "Secundaire regelaars om de tussendruk per zone of tapwand af te stellen op de juiste schenkdruk.",
+   "fr": "Détendeurs secondaires pour régler la pression intermédiaire par zone ou par colonne à la pression de tirage adéquate.",
+   "en": "Secondary regulators to set the intermediate pressure per zone or tap wall to the correct dispense pressure."
+  }
+ },
+ {
+  "gs": "high-pressure-gas-hoses",
+  "slug": "hogedruk-gasslangen",
+  "group": "hoge-druk-slangen",
+  "name": {
+   "nl": "Hogedruk-gasslangen",
+   "fr": "Flexibles gaz haute pression",
+   "en": "High-pressure gas hoses"
+  },
+  "intro": {
+   "nl": "Hogedrukslangen voor CO2 en N2 tussen gasfles en regelaar, in verschillende lengtes en aansluitingen (W21,8, SI 21,7, W24,32 en meer).",
+   "fr": "Flexibles haute pression pour CO2 et N2 entre bouteille et détendeur, en différentes longueurs et raccords (W21,8, SI 21,7, W24,32 et autres).",
+   "en": "High-pressure hoses for CO2 and N2 between cylinder and regulator, in various lengths and connections (W21.8, SI 21.7, W24.32 and more)."
+  }
+ },
+ {
+  "gs": "gas-distribution-accessories",
+  "slug": "gasverdeling",
+  "group": "koppelingen-bevestigingen",
+  "name": {
+   "nl": "Gasverdeling & toebehoren",
+   "fr": "Distribution de gaz et accessoires",
+   "en": "Gas distribution accessories"
+  },
+  "intro": {
+   "nl": "CO2-verdelers, flesbeugels, wandbeugels en toebehoren om gas veilig over meerdere lijnen te verdelen.",
+   "fr": "Distributeurs CO2, supports de bouteille, équerres murales et accessoires pour répartir le gaz en toute sécurité sur plusieurs lignes.",
+   "en": "CO2 distributors, cylinder brackets, wall brackets and accessories to distribute gas safely over several lines."
+  }
+ },
+ {
+  "gs": "cleaning-equipment",
+  "slug": "reinigingsmateriaal",
+  "group": "spoeladaptors",
+  "name": {
+   "nl": "Reinigingsmateriaal & spoelkoppelingen",
+   "fr": "Matériel de nettoyage et raccords de rinçage",
+   "en": "Cleaning equipment & rinse couplings"
+  },
+  "intro": {
+   "nl": "Spoelkoppelingen, spoeladapters, wandplaten en reinigingsflessen voor Sankey, Alumasc, Grundy, KeyKeg en U-type (UEC) systemen.",
+   "fr": "Raccords et adaptateurs de rinçage, plaques murales et bouteilles de nettoyage pour systèmes Sankey, Alumasc, Grundy, KeyKeg et type U (UEC).",
+   "en": "Rinse couplings, cleaning adapters, wall plates and cleaning bottles for Sankey, Alumasc, Grundy, KeyKeg and U-type (UEC) systems."
+  }
+ },
+ {
+  "gs": "cleaning-rinsing-accessories",
+  "slug": "reiniging-toebehoren",
+  "group": "spoeladaptors",
+  "name": {
+   "nl": "Reinigings- & spoeltoebehoren",
+   "fr": "Accessoires de nettoyage et rinçage",
+   "en": "Cleaning & rinsing accessories"
+  },
+  "intro": {
+   "nl": "Reinigingssponzen, koelwaterverdelers en ander toebehoren voor het spoelen en reinigen van tapinstallaties.",
+   "fr": "Éponges de nettoyage, distributeurs d'eau de refroidissement et autres accessoires pour le rinçage et le nettoyage des installations de tirage.",
+   "en": "Cleaning sponges, cooling water distributors and other accessories for rinsing and cleaning dispense systems."
+  }
+ },
+ {
+  "gs": "transfer-couplings",
+  "slug": "overgangskoppelingen",
+  "group": "koppelingen-bevestigingen",
+  "name": {
+   "nl": "Overgangskoppelingen",
+   "fr": "Raccords de transition",
+   "en": "Transfer couplings"
+  },
+  "intro": {
+   "nl": "Koppelingen tussen John Guest, bicone en flare, rechte stukken, moeren en wandkoppelingen voor bier- en gasleidingen.",
+   "fr": "Raccords entre John Guest, bicône et flare, pièces droites, écrous et raccords muraux pour conduites de bière et de gaz.",
+   "en": "Couplings between John Guest, bicone and flare, straight pieces, nuts and wall couplings for beer and gas lines."
+  }
+ },
+ {
+  "gs": "couplings-and-nipples",
+  "slug": "koppelingen-nippels",
+  "group": "koppelingen-bevestigingen",
+  "name": {
+   "nl": "Koppelingen & nippels",
+   "fr": "Raccords et embouts",
+   "en": "Couplings & nipples"
+  },
+  "intro": {
+   "nl": "Insteekkoppelingen, slangpilaren, CO2-afsluiters en verloopnippels voor het aansluiten van leidingen.",
+   "fr": "Raccords instantanés, embouts cannelés, vannes CO2 et nipples de réduction pour le raccordement des conduites.",
+   "en": "Push-in couplings, hose nipples, CO2 shut-off valves and reducing nipples for connecting lines."
+  }
+ },
+ {
+  "gs": "wall-mounts",
+  "slug": "wandbevestigingen",
+  "group": "koppelingen-bevestigingen",
+  "name": {
+   "nl": "Wandbevestigingen",
+   "fr": "Fixations murales",
+   "en": "Wall mounts"
+  },
+  "intro": {
+   "nl": "Wandbeugels en wandplaten in inox en messing voor de montage van koppelingen en regelaars.",
+   "fr": "Équerres et plaques murales en inox et laiton pour le montage de raccords et de détendeurs.",
+   "en": "Wall brackets and wall plates in stainless steel and brass for mounting couplings and regulators."
+  }
+ },
+ {
+  "gs": "bolts-nuts-stops",
+  "slug": "moeren-pluggen",
+  "group": "koppelingen-bevestigingen",
+  "name": {
+   "nl": "Moeren, pluggen & stoppen",
+   "fr": "Écrous, bouchons et butées",
+   "en": "Bolts, nuts & stops"
+  },
+  "intro": {
+   "nl": "Moeren, blindmoeren en pluggen in messing, vernikkeld messing en inox.",
+   "fr": "Écrous, écrous borgnes et bouchons en laiton, laiton nickelé et inox.",
+   "en": "Nuts, blind nuts and plugs in brass, nickel-plated brass and stainless steel."
+  }
+ },
+ {
+  "gs": "adapters",
+  "slug": "adapters",
+  "group": "koppelingen-bevestigingen",
+  "name": {
+   "nl": "Adapters",
+   "fr": "Adaptateurs",
+   "en": "Adapters"
+  },
+  "intro": {
+   "nl": "Verloopstukken en adapters tussen verschillende draadtypes.",
+   "fr": "Réductions et adaptateurs entre différents types de filetage.",
+   "en": "Reducers and adapters between different thread types."
+  }
+ },
+ {
+  "gs": "valves",
+  "slug": "kranen-kleppen",
+  "group": "koppelingen-bevestigingen",
+  "name": {
+   "nl": "Kogelkranen & kleppen",
+   "fr": "Robinets et clapets",
+   "en": "Valves"
+  },
+  "intro": {
+   "nl": "Kogelkranen, terugslagkleppen en hogedrukafsluiters voor gas- en vloeistofleidingen.",
+   "fr": "Robinets à bille, clapets anti-retour et vannes haute pression pour conduites de gaz et de liquide.",
+   "en": "Ball valves, check valves and high-pressure valves for gas and liquid lines."
+  }
+ },
+ {
+  "gs": "o-rings",
+  "slug": "o-ringen",
+  "group": "koppelingen-bevestigingen",
+  "name": {
+   "nl": "O-ringen",
+   "fr": "Joints toriques",
+   "en": "O-rings"
+  },
+  "intro": {
+   "nl": "O-ringen in NBR in verschillende maten en hardheden.",
+   "fr": "Joints toriques en NBR en différentes dimensions et duretés.",
+   "en": "NBR O-rings in various sizes and hardnesses."
+  }
+ },
+ {
+  "gs": "seals",
+  "slug": "dichtingen",
+  "group": "koppelingen-bevestigingen",
+  "name": {
+   "nl": "Dichtingen",
+   "fr": "Joints",
+   "en": "Seals"
+  },
+  "intro": {
+   "nl": "Dichtingen in NBR, EPDM, silicone en nylon, deels FDA-conform, voor koppelingen, regelaars en tapkoppen.",
+   "fr": "Joints en NBR, EPDM, silicone et nylon, en partie conformes FDA, pour raccords, détendeurs et têtes de soutirage.",
+   "en": "Seals in NBR, EPDM, silicone and nylon, partly FDA compliant, for couplings, regulators and dispense heads."
+  }
+ },
+ {
+  "gs": "dispense-head-accessories",
+  "slug": "tapkop-toebehoren",
+  "group": null,
+  "name": {
+   "nl": "Tapkop-toebehoren",
+   "fr": "Accessoires pour têtes de soutirage",
+   "en": "Dispense head accessories"
+  },
+  "intro": {
+   "nl": "Steunen, terugslagkleppen en veiligheidsventielen voor tapkoppen.",
+   "fr": "Supports, clapets anti-retour et soupapes de sécurité pour têtes de soutirage.",
+   "en": "Supports, non-return valves and safety valves for dispense heads."
+  }
+ },
+ {
+  "gs": "tower-accessories",
+  "slug": "tapzuil-toebehoren",
+  "group": null,
+  "name": {
+   "nl": "Tapzuilen & toebehoren",
+   "fr": "Colonnes et accessoires",
+   "en": "Towers & accessories"
+  },
+  "intro": {
+   "nl": "Draadbuizen, moeren, koelblokken, kraanaansluitstukken en reclamehouders voor tapzuilen.",
+   "fr": "Tubes filetés, écrous, blocs de refroidissement, raccords de robinet et porte-publicités pour colonnes de tirage.",
+   "en": "Threaded tubes, nuts, cooling blocks, tap connection pieces and publicity holders for beer towers."
+  }
+ },
+ {
+  "gs": "pumps-accessories",
+  "slug": "pompen",
+  "group": null,
+  "name": {
+   "nl": "Pompen & toebehoren",
+   "fr": "Pompes et accessoires",
+   "en": "Pumps & accessories"
+  },
+  "intro": {
+   "nl": "Agitatorpompen, Flojet-pompen en montagetoebehoren voor koel- en tapinstallaties.",
+   "fr": "Pompes agitatrices, pompes Flojet et accessoires de montage pour installations de refroidissement et de tirage.",
+   "en": "Agitator pumps, Flojet pumps and mounting accessories for cooling and dispense installations."
+  }
+ },
+ {
+  "gs": "tubing",
+  "slug": "leidingen-klemmen",
+  "group": null,
+  "name": {
+   "nl": "Leidingen, isolatie & klemmen",
+   "fr": "Tuyaux, isolation et colliers",
+   "en": "Tubing, insulation & clamps"
+  },
+  "intro": {
+   "nl": "Leidingen, isolatieslangen, slangklemmen en slangverbinders voor drank- en koelleidingen.",
+   "fr": "Tuyaux, gaines isolantes, colliers et raccords de tuyau pour conduites de boisson et de refroidissement.",
+   "en": "Tubing, insulation hoses, hose clamps and hose connectors for beverage and cooling lines."
+  }
+ },
+ {
+  "gs": "pressure-gauges",
+  "slug": "manometers",
+  "group": "druk-regelaars",
+  "name": {
+   "nl": "Manometers",
+   "fr": "Manomètres",
+   "en": "Pressure gauges"
+  },
+  "intro": {
+   "nl": "Vervangmanometers voor hoge- en lagedrukregelaars.",
+   "fr": "Manomètres de rechange pour détendeurs haute et basse pression.",
+   "en": "Replacement pressure gauges for high- and low-pressure regulators."
+  }
+ },
+ {
+  "gs": "glass-rinsing-cooling",
+  "slug": "glazenspoeling-koeling",
+  "group": null,
+  "name": {
+   "nl": "Glazenspoeling & -koeling",
+   "fr": "Rinçage et refroidissement de verres",
+   "en": "Glass rinsing & cooling"
+  },
+  "intro": {
+   "nl": "Glazenspoelers, glazenkoelers en afdekplaten voor de toog.",
+   "fr": "Rince-verres, refroidisseurs de verres et plaques de recouvrement pour le comptoir.",
+   "en": "Glass rinsers, glass coolers and cover plates for the bar."
+  }
+ },
+ {
+  "gs": "glass-rinsing-cooling-accessories",
+  "slug": "glazenspoeling-toebehoren",
+  "group": null,
+  "name": {
+   "nl": "Toebehoren glazenspoeling",
+   "fr": "Accessoires rinçage de verres",
+   "en": "Glass rinsing accessories"
+  },
+  "intro": {
+   "nl": "Ventielen en onderdelen voor glazenspoelers.",
+   "fr": "Valves et pièces pour rince-verres.",
+   "en": "Valves and parts for glass rinsers."
+  }
+ },
+ {
+  "gs": "water-faucets",
+  "slug": "waterkranen",
+  "group": null,
+  "name": {
+   "nl": "Waterkranen",
+   "fr": "Robinets d'eau",
+   "en": "Water faucets"
+  },
+  "intro": {
+   "nl": "Waterkranen en spoelbakkranen voor de toog.",
+   "fr": "Robinets d'eau et robinets d'évier pour le comptoir.",
+   "en": "Water taps and sink taps for the bar."
+  }
+ },
+ {
+  "gs": "water-faucets-accessories",
+  "slug": "waterkranen-toebehoren",
+  "group": null,
+  "name": {
+   "nl": "Toebehoren waterkranen & afvoer",
+   "fr": "Accessoires robinets et évacuation",
+   "en": "Faucet & drain accessories"
+  },
+  "intro": {
+   "nl": "Onderdelen voor waterkranen en afvoermateriaal voor spoelbakken en lekbakken.",
+   "fr": "Pièces pour robinets d'eau et matériel d'évacuation pour éviers et égouttoirs.",
+   "en": "Parts for water taps and drain fittings for sinks and drip trays."
+  }
+ },
+ {
+  "gs": "water-pressure-reducers",
+  "slug": "waterdrukverminderaars",
+  "group": null,
+  "name": {
+   "nl": "Waterdrukverminderaars",
+   "fr": "Réducteurs de pression d'eau",
+   "en": "Water pressure reducers"
+  },
+  "intro": {
+   "nl": "Drukverminderaars voor de wateraansluiting van tap- en spoelinstallaties.",
+   "fr": "Réducteurs de pression pour l'alimentation en eau des installations de tirage et de rinçage.",
+   "en": "Pressure reducers for the water supply of dispense and rinse installations."
+  }
+ },
+ {
+  "gs": "beer-tanks",
+  "slug": "biertanks",
+  "group": null,
+  "name": {
+   "nl": "Biertanks & toebehoren",
+   "fr": "Tanks à bière et accessoires",
+   "en": "Beer tanks & accessories"
+  },
+  "intro": {
+   "nl": "Koppelingen, dichtingen, slangklemmen en lekbakken voor tankbierinstallaties.",
+   "fr": "Raccords, joints, colliers et égouttoirs pour installations de bière en tank.",
+   "en": "Couplings, gaskets, hose clamps and drip trays for tank beer installations."
+  }
+ },
+ {
+  "gs": "tables-stands-risers",
+  "slug": "tafels-onderstellen",
+  "group": null,
+  "name": {
+   "nl": "Tafels, onderstellen & verhogers",
+   "fr": "Tables, supports et rehausses",
+   "en": "Tables, stands & risers"
+  },
+  "intro": {
+   "nl": "Koeltafels, steunen en verhogers voor bierkoelers en kasten.",
+   "fr": "Tables, supports et rehausses pour refroidisseurs à bière et armoires.",
+   "en": "Tables, supports and risers for beer coolers and cabinets."
+  }
+ },
+ {
+  "gs": "installation-maintenance-equipment",
+  "slug": "installatie-onderhoud",
+  "group": null,
+  "name": {
+   "nl": "Installatie & onderhoud",
+   "fr": "Installation et entretien",
+   "en": "Installation & maintenance"
+  },
+  "intro": {
+   "nl": "Kabelbinders, kraanvet en ander verbruiksmateriaal voor installatie en onderhoud.",
+   "fr": "Colliers de serrage, graisse pour robinets et autres consommables pour l'installation et l'entretien.",
+   "en": "Cable ties, tap grease and other consumables for installation and maintenance."
+  }
+ }
+]

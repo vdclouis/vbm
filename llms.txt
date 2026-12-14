@@ -1,0 +1,53 @@
+# Verbeemen DS
+
+> Belgian B2B manufacturer and assembler of CO2/N2 pressure regulators, high-pressure gas hoses, rinse/cleaning couplings and couplings for beer and beverage dispense (Heist-op-den-Berg, Belgium). Pages are available in Dutch (root), French (/fr/) and English (/en/).
+
+## Product groups
+- [pressure regulators](https://verbeemen.be/en/druk-regelaars.html)
+- [high-pressure hoses](https://verbeemen.be/en/hoge-druk-slangen.html)
+- [rinse adapters](https://verbeemen.be/en/spoeladaptors.html)
+- [couplings & fittings](https://verbeemen.be/en/koppelingen-bevestigingen.html)
+
+## Product catalogue (423 items)
+- [Catalogue overview](https://verbeemen.be/en/catalogus.html)
+- [High-pressure regulators](https://verbeemen.be/en/catalogus/hogedrukregelaars.html): 58 items. Primary CO2/N2 regulators for mounting on the cylinder or bundle, with safety valve and a choice of outlets.
+- [Low-pressure regulators](https://verbeemen.be/en/catalogus/lagedrukregelaars.html): 18 items. Secondary regulators to set the intermediate pressure per zone or tap wall to the correct dispense pressure.
+- [High-pressure gas hoses](https://verbeemen.be/en/catalogus/hogedruk-gasslangen.html): 48 items. High-pressure hoses for CO2 and N2 between cylinder and regulator, in various lengths and connections (W21.8, SI 21.7, W24.32 and more).
+- [Gas distribution accessories](https://verbeemen.be/en/catalogus/gasverdeling.html): 14 items. CO2 distributors, cylinder brackets, wall brackets and accessories to distribute gas safely over several lines.
+- [Cleaning equipment & rinse couplings](https://verbeemen.be/en/catalogus/reinigingsmateriaal.html): 70 items. Rinse couplings, cleaning adapters, wall plates and cleaning bottles for Sankey, Alumasc, Grundy, KeyKeg and U-type (UEC) systems.
+- [Cleaning & rinsing accessories](https://verbeemen.be/en/catalogus/reiniging-toebehoren.html): 8 items. Cleaning sponges, cooling water distributors and other accessories for rinsing and cleaning dispense systems.
+- [Transfer couplings](https://verbeemen.be/en/catalogus/overgangskoppelingen.html): 20 items. Couplings between John Guest, bicone and flare, straight pieces, nuts and wall couplings for beer and gas lines.
+- [Couplings & nipples](https://verbeemen.be/en/catalogus/koppelingen-nippels.html): 22 items. Push-in couplings, hose nipples, CO2 shut-off valves and reducing nipples for connecting lines.
+- [Wall mounts](https://verbeemen.be/en/catalogus/wandbevestigingen.html): 7 items. Wall brackets and wall plates in stainless steel and brass for mounting couplings and regulators.
+- [Bolts, nuts & stops](https://verbeemen.be/en/catalogus/moeren-pluggen.html): 12 items. Nuts, blind nuts and plugs in brass, nickel-plated brass and stainless steel.
+- [Adapters](https://verbeemen.be/en/catalogus/adapters.html): 4 items. Reducers and adapters between different thread types.
+- [Valves](https://verbeemen.be/en/catalogus/kranen-kleppen.html): 8 items. Ball valves, check valves and high-pressure valves for gas and liquid lines.
+- [O-rings](https://verbeemen.be/en/catalogus/o-ringen.html): 7 items. NBR O-rings in various sizes and hardnesses.
+- [Seals](https://verbeemen.be/en/catalogus/dichtingen.html): 15 items. Seals in NBR, EPDM, silicone and nylon, partly FDA compliant, for couplings, regulators and dispense heads.
+- [Dispense head accessories](https://verbeemen.be/en/catalogus/tapkop-toebehoren.html): 3 items. Supports, non-return valves and safety valves for dispense heads.
+- [Towers & accessories](https://verbeemen.be/en/catalogus/tapzuil-toebehoren.html): 26 items. Threaded tubes, nuts, cooling blocks, tap connection pieces and publicity holders for beer towers.
+- [Pumps & accessories](https://verbeemen.be/en/catalogus/pompen.html): 13 items. Agitator pumps, Flojet pumps and mounting accessories for cooling and dispense installations.
+- [Tubing, insulation & clamps](https://verbeemen.be/en/catalogus/leidingen-klemmen.html): 7 items. Tubing, insulation hoses, hose clamps and hose connectors for beverage and cooling lines.
+- [Pressure gauges](https://verbeemen.be/en/catalogus/manometers.html): 6 items. Replacement pressure gauges for high- and low-pressure regulators.
+- [Glass rinsing & cooling](https://verbeemen.be/en/catalogus/glazenspoeling-koeling.html): 6 items. Glass rinsers, glass coolers and cover plates for the bar.
+- [Glass rinsing accessories](https://verbeemen.be/en/catalogus/glazenspoeling-toebehoren.html): 2 items. Valves and parts for glass rinsers.
+- [Water faucets](https://verbeemen.be/en/catalogus/waterkranen.html): 6 items. Water taps and sink taps for the bar.
+- [Faucet & drain accessories](https://verbeemen.be/en/catalogus/waterkranen-toebehoren.html): 22 items. Parts for water taps and drain fittings for sinks and drip trays.
+- [Water pressure reducers](https://verbeemen.be/en/catalogus/waterdrukverminderaars.html): 3 items. Pressure reducers for the water supply of dispense and rinse installations.
+- [Beer tanks & accessories](https://verbeemen.be/en/catalogus/biertanks.html): 7 items. Couplings, gaskets, hose clamps and drip trays for tank beer installations.
+- [Tables, stands & risers](https://verbeemen.be/en/catalogus/tafels-onderstellen.html): 6 items. Tables, supports and risers for beer coolers and cabinets.
+- [Installation & maintenance](https://verbeemen.be/en/catalogus/installatie-onderhoud.html): 5 items. Cable ties, tap grease and other consumables for installation and maintenance.
+- [Full item list with specifications](https://verbeemen.be/llms-full.txt)
+
+## Contact
+- [Request a quote](https://verbeemen.be/en/offerte-aanvragen.html)
+
+## Technical guides
+- [Primary vs. secondary CO2 regulator](https://verbeemen.be/en/gids-primaire-secundaire-co2-regelaar.html): The difference, and why many installations need both.
+- [W21.8, SI 21.7 or W24.32: which gas cylinder connection do you need?](https://verbeemen.be/en/gids-gasflesaansluiting-w218-si217-w2432.html): Which connection belongs to CO2, nitrogen and mixed gas, and how to choose the right regulator or hose.
+- [Choosing a CO2/N2 high-pressure hose: connection, length and safety cable](https://verbeemen.be/en/gids-hogedrukslang-kiezen.html): In five steps: cylinder connection, regulator-side connection, length, elbow and safety cable.
+- [Choosing a rinse adapter: Sankey, Alumasc, Grundy, KeyKeg or UEC](https://verbeemen.be/en/gids-spoeladaptor-kiezen.html): The systems side by side, and when to choose a ball valve, check valve, wall mounting or transfer piece.
+- [Glossary](https://verbeemen.be/en/kennisbank.html#begrippenlijst)
+
+## About
+- [About Verbeemen DS](https://verbeemen.be/en/over-ons.html): Verbeemen started more than 100 years ago as a foundry in Mechelen. Today Verbeemen DS designs, assembles and tests dispensing systems in Heist-op-den-Berg. Owned since 2022 by Arnaud and Louis Van de Calseyde.
