@@ -456,3 +456,8 @@ footer.site-footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direc
 
 /* links in running text: underline, so they are not distinguished by colour alone (axe link-in-text-block) */
 p a:not(.btn),.glossary dd a{text-decoration:underline;text-underline-offset:.15em;}
+
+/* ---------- closure notice (injected by main.js) ---------- */
+.closure-notice{background:var(--cyan);color:var(--graphite);font-size:.88rem;text-align:center;}
+.closure-notice p{margin:0;padding:10px 0;}
+.closure-notice strong{font-weight:600;}

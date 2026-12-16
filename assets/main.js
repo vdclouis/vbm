@@ -1,4 +1,20 @@
 document.addEventListener('DOMContentLoaded', function () {
+  // --- Closure notice: shown until the end of NOTICE_END (local time) ---
+  var NOTICE_END = new Date(2027, 0, 1); // 1 Jan 2027 00:00 = after 31/12/2026
+  if (new Date() < NOTICE_END) {
+    var lang = (document.documentElement.lang || 'nl').slice(0, 2);
+    var noticeText = {
+      nl: '<strong>Gesloten wegens inventaris en vakantie</strong> van 21/12 tot en met 31/12.',
+      en: '<strong>Closed for inventory and holidays</strong> from 21/12 up to and including 31/12.',
+      fr: '<strong>Fermé pour inventaire et vacances</strong> du 21/12 au 31/12 inclus.'
+    };
+    var notice = document.createElement('div');
+    notice.className = 'closure-notice';
+    notice.setAttribute('role', 'note');
+    notice.innerHTML = '<div class="wrap"><p>' + (noticeText[lang] || noticeText.nl) + '</p></div>';
+    document.body.insertBefore(notice, document.body.firstChild);
+  }
+
   var toggle = document.querySelector('.nav-toggle');
   var nav = document.querySelector('.main-nav');
   if (toggle && nav) {
